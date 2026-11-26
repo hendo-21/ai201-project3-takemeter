@@ -119,7 +119,7 @@ When set to a float, the value acts as a ratio of total training steps. Given th
 To establish a zero-shot baseline, Groq's `llama-3.3-70b-versatile` was tasked with using provided label definitions to label the 31 examples from the test set. The prompt used is shared below:
 
 ``` 
-You are classifying posts about player transfer rumors at Tottenham Hotsput
+You are classifying posts about player transfer rumors at Tottenham Hotspur
 Football Club from the fan subreddit r/coys.
 Assign each post to exactly one of the following categories.
 
